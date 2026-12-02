@@ -1,0 +1,149 @@
+id: pet_yuese
+num: 1000
+element: ElfKing
+baseStats:
+  hp: 250
+  atk: 190
+  def: 170
+  spa: 190
+  spd: 170
+  spe: 175
+heightRange:
+  - 124
+  - 129
+weightRange:
+  - 36
+  - 41
+genderRatio:
+  - 0
+  - 10
+ability:
+  - $ref:
+      projectId: joseph-community
+      kind: mark
+      id: mark_ability_wangzhe
+emblem:
+  - $ref:
+      projectId: joseph-community
+      kind: mark
+      id: mark_emblem_wangzhe
+learnable_skills:
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_shengmingtongdao
+    level: 1
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_huiguiyuandian
+    level: 5
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_wangzhexueyi
+    level: 10
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_wangzhexueni
+    level: 15
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_huankongshengzhan
+    level: 20
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_fenlingtianqu
+    level: 25
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_wangzhedizhen
+    level: 30
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_wangzhelunxian
+    level: 35
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_buhuolinghun
+    level: 40
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_baolihuangquan
+    level: 45
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_yinyueyinji
+    level: 50
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_lingyikongbu
+    level: 55
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_zhenshinikongbo
+    level: 60
+    hidden: false
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_nishixingzhen
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_qingtianxiuluo
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_shenglingmieshi
+    level: 60
+    hidden: true
+  - skill_id:
+      $ref:
+        projectId: joseph-community
+        kind: skill
+        id: skill_jinglingwangzhinu
+    level: 60
+    hidden: true

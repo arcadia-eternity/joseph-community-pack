@@ -1,0 +1,50 @@
+{
+  "name": "@arcadia-eternity/joseph-community",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "files": [
+    "dist",
+    "assets"
+  ],
+  "scripts": {
+    "rename": "arcadia-content rename",
+    "check": "arcadia-content check",
+    "build": "arcadia-content build",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "demo": "npm run build && arcadia-content demo",
+    "preview": "npm run build && arcadia-content preview",
+    "pack": "arcadia-content pack",
+    "workspace": "arcadia-content workspace . describe",
+    "mcp": "arcadia-content-mcp ."
+  },
+  "devDependencies": {
+    "@arcadia-eternity/content-sdk": "6.3.0",
+    "@types/node": "26.6.6",
+    "fflate": "0.8.3",
+    "typescript": "6.0.3"
+  },
+  "arcadia": {
+    "formatVersion": 1,
+    "projectId": "joseph-community",
+    "namespace": "joseph-community",
+    "content": "dist/content.json",
+    "sdkApi": 6,
+    "presentation": "dist/presentation.json",
+    "effectSources": "src/effects",
+    "effectArtifact": "dist/arcadia-effects.json"
+  },
+  "description": "精灵王约瑟社区复刻包",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/arcadia-eternity/joseph-community-pack.git"
+  },
+  "engines": {
+    "node": ">=24 <25",
+    "arcadia": "^6.3.0"
+  },
+  "dependencies": {
+    "@arcadia-eternity/data-pack-base": "6.2.0"
+  }
+}

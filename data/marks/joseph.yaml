@@ -1,0 +1,91 @@
+- id: mark_ability_wangzhe
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  behaviors:
+    - useId: minimum-rage
+      definitionId:
+        $ref:
+          projectId: joseph-community
+          kind: behavior
+          id: minimum-rage
+    - useId: block-opposing-marks
+      definitionId:
+        $ref:
+          projectId: joseph-community
+          kind: behavior
+          id: block-opposing-marks
+  tags:
+    - ability
+- id: mark_emblem_wangzhe
+  config:
+    persistent: true
+    keepOnSwitchOut: true
+    destroyable: false
+  tags:
+    - emblem
+- id: mark_xueyi
+  config:
+    isShield: true
+    persistent: true
+    stackable: true
+    maxStacks: 2147483647
+    stackStrategy: stack
+  behaviors:
+    - useId: one-hp-on-shield-loss
+      definitionId:
+        $ref:
+          projectId: joseph-community
+          kind: behavior
+          id: one-hp-on-shield-loss
+- id: mark_shapo
+  config:
+    persistent: true
+  behaviors:
+    - useId: next-hit-critical
+      definitionId:
+        $ref:
+          projectId: joseph-community
+          kind: behavior
+          id: next-hit-critical
+- id: mark_yinyueyinji
+  config:
+    persistent: true
+    transferOnSwitch: true
+    inheritOnFaint: true
+  behaviors:
+    - useId: evasion-on-transfer
+      definitionId:
+        $ref:
+          projectId: joseph-community
+          kind: behavior
+          id: evasion-on-transfer
+- id: mark_kongbu
+  config:
+    duration: 1
+    persistent: false
+    durationClock:
+      kind: globalRound
+      start: nextRound
+  behaviors:
+    - useId: prevent-and-reflect-next-round
+      definitionId:
+        $ref:
+          projectId: joseph-community
+          kind: behavior
+          id: prevent-and-reflect-next-round
+- id: mark_dixian
+  config:
+    duration: 1
+    persistent: false
+    durationClock:
+      kind: globalRound
+      start: nextRound
+  behaviors:
+    - useId: disable-attacks-next-round
+      definitionId:
+        $ref:
+          projectId: joseph-community
+          kind: behavior
+          id: disable-attacks-next-round

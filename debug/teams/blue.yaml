@@ -1,0 +1,29 @@
+schemaVersion: 1
+id: blue
+name: Blue
+team:
+  - name: 约瑟
+    species: joseph-community:pet_yuese
+    level: 100
+    nature: Hardy
+    skills:
+      - joseph-community:skill_qingtianxiuluo
+      - joseph-community:skill_huankongshengzhan
+      - joseph-community:skill_baolihuangquan
+      - joseph-community:skill_zhenshinikongbo
+    evs:
+      hp: 0
+      atk: 0
+      def: 0
+      spa: 0
+      spd: 0
+      spe: 0
+    ivs:
+      hp: 31
+      atk: 31
+      def: 31
+      spa: 31
+      spd: 31
+      spe: 31
+    ability: joseph-community:mark_ability_wangzhe
+    emblem: joseph-community:mark_emblem_wangzhe

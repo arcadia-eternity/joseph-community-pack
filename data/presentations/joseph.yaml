@@ -1,0 +1,136 @@
+- id: pet_yuese
+  target:
+    kind: species
+    id: pet_yuese
+  icon: pet-icon
+  portrait: pet-portrait
+  cry: pet-cry
+  battle:
+    renderer: seer2-swf
+    source: pet-fight
+    fallback: pet-portrait
+- id: skill_shengmingtongdao
+  target:
+    kind: skills
+    id: skill_shengmingtongdao
+  sfx: sfx-01_1_001
+  vfx: vfx-18_1_018
+- id: skill_huiguiyuandian
+  target:
+    kind: skills
+    id: skill_huiguiyuandian
+  sfx: sfx-01_3_001
+  vfx: vfx-18_3_016
+- id: skill_wangzhexueyi
+  target:
+    kind: skills
+    id: skill_wangzhexueyi
+  sfx: sfx-01_3_001
+  vfx: vfx-18_3_016
+- id: skill_wangzhexueni
+  target:
+    kind: skills
+    id: skill_wangzhexueni
+  sfx: sfx-01_1_001
+  vfx: vfx-18_1_018
+- id: skill_huankongshengzhan
+  target:
+    kind: skills
+    id: skill_huankongshengzhan
+  sfx: sfx-01_2_003
+  vfx: vfx-18_2_010
+- id: skill_fenlingtianqu
+  target:
+    kind: skills
+    id: skill_fenlingtianqu
+  sfx: sfx-01_1_003
+  vfx: vfx-18_1_018
+- id: skill_wangzhedizhen
+  target:
+    kind: skills
+    id: skill_wangzhedizhen
+  sfx: sfx-01_1_003
+  vfx: vfx-18_1_018
+- id: skill_wangzhelunxian
+  target:
+    kind: skills
+    id: skill_wangzhelunxian
+  sfx: sfx-01_2_003
+  vfx: vfx-18_2_010
+- id: skill_buhuolinghun
+  target:
+    kind: skills
+    id: skill_buhuolinghun
+  sfx: sfx-01_1_001
+  vfx: vfx-18_1_018
+- id: skill_baolihuangquan
+  target:
+    kind: skills
+    id: skill_baolihuangquan
+  sfx: sfx-01_1_001
+  vfx: vfx-18_1_018
+- id: skill_yinyueyinji
+  target:
+    kind: skills
+    id: skill_yinyueyinji
+  vfx: vfx-18_3_016
+- id: skill_lingyikongbu
+  target:
+    kind: skills
+    id: skill_lingyikongbu
+  vfx: vfx-18_3_016
+- id: skill_zhenshinikongbo
+  target:
+    kind: skills
+    id: skill_zhenshinikongbo
+  sfx: sfx-14331
+  vfx: vfx-02_1_003
+- id: skill_nishixingzhen
+  target:
+    kind: skills
+    id: skill_nishixingzhen
+  sfx: sfx-01_1_001
+  vfx: vfx-18_1_018
+- id: skill_qingtianxiuluo
+  target:
+    kind: skills
+    id: skill_qingtianxiuluo
+  sfx: sfx-01_2_001
+  vfx: vfx-18_2_010
+- id: skill_shenglingmieshi
+  target:
+    kind: skills
+    id: skill_shenglingmieshi
+  sfx: sfx-01_1_001
+  vfx: vfx-18_1_018
+- id: skill_jinglingwangzhinu
+  target:
+    kind: skills
+    id: skill_jinglingwangzhinu
+  sfx: sfx-14331
+  vfx: vfx-02_3_009
+- id: mark_xueyi
+  target:
+    kind: marks
+    id: mark_xueyi
+  icon: icon-3468
+- id: mark_shapo
+  target:
+    kind: marks
+    id: mark_shapo
+  icon: icon-3666
+- id: mark_yinyueyinji
+  target:
+    kind: marks
+    id: mark_yinyueyinji
+  icon: icon-3688
+- id: mark_kongbu
+  target:
+    kind: marks
+    id: mark_kongbu
+  icon: icon-3679
+- id: mark_dixian
+  target:
+    kind: marks
+    id: mark_dixian
+  icon: icon-3620

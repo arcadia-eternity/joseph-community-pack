@@ -1,0 +1,51 @@
+skill_shengmingtongdao:
+  name: 生命通道
+  description: 附加目标当前体力13%的伤害 并回复等量体力 上限100点
+skill_huiguiyuandian:
+  name: 回归原点
+  description: 双方各回复最大体力的50%
+skill_wangzhexueyi:
+  name: 王者血衣
+  description: 将当前体力化为血衣 再次使用解除 血衣消失时体力降至1点
+skill_wangzhexueni:
+  name: 王者血逆
+  description: 回满怒气 消耗与实际回复量相同的体力
+skill_huankongshengzhan:
+  name: 幻空圣斩
+  description: 自身怒气高于50时威力增加50
+skill_fenlingtianqu:
+  name: 焚灵天躯
+  description: ''
+skill_wangzhedizhen:
+  name: 王者地震
+  description: 目标有能力弱化时伤害提高50%
+skill_wangzhelunxian:
+  name: 王者沦陷
+  description: 使目标下回合攻击技能无效 连续使用无效
+skill_buhuolinghun:
+  name: 捕获灵魂
+  description: 击败对手后 下一个技能必中 若为攻击技能则必定暴击
+skill_baolihuangquan:
+  name: 暴戾皇拳
+  description: 目标每级能力强化使本招暴击率提高20个百分点
+skill_yinyueyinji:
+  name: 银月印记
+  description: 回复最大体力的25% 下一个上场的队友在上场回合获得70%闪避
+skill_lingyikongbu:
+  name: 灵翼空步
+  description: 下回合吸收攻击伤害 每次吸收有35%概率反弹 连续使用无效
+skill_zhenshinikongbo:
+  name: 震世逆空波
+  description: 先制+4 无视防御强化和护盾
+skill_nishixingzhen:
+  name: 逆世星阵
+  description: 先制+4 随机施加一种不良状态
+skill_qingtianxiuluo:
+  name: 擎天修罗
+  description: 先制+4 清除对手能力强化
+skill_shenglingmieshi:
+  name: 圣灵瀎世
+  description: 先制+4 必定暴击
+skill_jinglingwangzhinu:
+  name: 精灵王之怒
+  description: 本次伤害不低于技能威力
