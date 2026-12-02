@@ -14,7 +14,7 @@ npm run demo -- --seed joseph-first
 npm exec -- arcadia-content workspace . release --execute
 ```
 
-发行检查会生成 `arcadia-eternity-joseph-community-0.1.0.tgz`，并在独立安装目录用该归档运行场景测试。桌面端可用「调试试玩」运行当前源码，也可从资料包库安装归档，再将它加入自己的对战环境。
+在 GitHub Actions 中手动运行「Release content pack」。当前版本已发布时，工作流会把补丁版本和锁文件一起提交到源码分支，再验证归档并创建新标签。发行检查会生成 `arcadia-eternity-joseph-community-<版本>.tgz`，并在独立安装目录用该归档运行场景测试。桌面端可用「调试试玩」运行当前源码，也可从资料包库安装归档，再将它加入自己的对战环境。
 
 ## 复用主包效果
 
