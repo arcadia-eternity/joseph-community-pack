@@ -2,12 +2,34 @@
   "version": 2,
   "bindings": [
     {
+      "id": "mark_ability_wangzhe",
+      "target": {
+        "kind": "marks",
+        "id": "mark_ability_wangzhe"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-ability"
+      }
+    },
+    {
       "id": "mark_dixian",
       "target": {
         "kind": "marks",
         "id": "mark_dixian"
       },
       "icon": "icon-3620"
+    },
+    {
+      "id": "mark_emblem_wangzhe",
+      "target": {
+        "kind": "marks",
+        "id": "mark_emblem_wangzhe"
+      },
+      "icon": {
+        "namespace": "base",
+        "id": "mark:default-emblem"
+      }
     },
     {
       "id": "mark_kongbu",
