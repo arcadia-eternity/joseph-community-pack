@@ -109,6 +109,16 @@
     id: skill_jinglingwangzhinu
   sfx: sfx-14331
   vfx: vfx-02_3_009
+- id: mark_ability_wangzhe
+  target:
+    kind: marks
+    id: mark_ability_wangzhe
+  icon: { namespace: base, id: 'mark:default-ability' }
+- id: mark_emblem_wangzhe
+  target:
+    kind: marks
+    id: mark_emblem_wangzhe
+  icon: { namespace: base, id: 'mark:default-emblem' }
 - id: mark_xueyi
   target:
     kind: marks
