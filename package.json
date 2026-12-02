@@ -1,0 +1,55 @@
+{
+  "name": "@arcadia-eternity/joseph-community",
+  "version": "0.1.0",
+  "description": "精灵王约瑟社区复刻包",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25",
+    "arcadia": "^6.3.0"
+  },
+  "arcadia": {
+    "formatVersion": 1,
+    "projectId": "joseph-community",
+    "namespace": "joseph-community",
+    "content": "dist/content.json",
+    "sdkApi": 6,
+    "presentation": "dist/presentation.json",
+    "effectArtifact": "dist/arcadia-effects.json"
+  },
+  "dependencies": {
+    "@arcadia-eternity/data-pack-base": "6.2.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arcadia-eternity/joseph-community-pack.git"
+  },
+  "files": [
+    "LICENSE",
+    "README.md",
+    "assets/audio/01_1_001.mp3",
+    "assets/audio/01_1_003.mp3",
+    "assets/audio/01_2_001.mp3",
+    "assets/audio/01_2_003.mp3",
+    "assets/audio/01_3_001.mp3",
+    "assets/audio/14331.mp3",
+    "assets/image/3468.png",
+    "assets/image/3620.png",
+    "assets/image/3666.png",
+    "assets/image/3679.png",
+    "assets/image/3688.png",
+    "assets/pet/1000.mp3",
+    "assets/pet/1000.swf",
+    "assets/pet/icon.png",
+    "assets/pet/portrait.png",
+    "assets/swf/02_1_003.swf",
+    "assets/swf/02_3_009.swf",
+    "assets/swf/18_1_018.swf",
+    "assets/swf/18_2_010.swf",
+    "assets/swf/18_3_016.swf",
+    "dist/arcadia-effects.json",
+    "dist/content.json",
+    "dist/presentation.json",
+    "package.json"
+  ]
+}

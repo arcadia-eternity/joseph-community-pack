@@ -1,0 +1,484 @@
+{
+  "version": 2,
+  "bindings": [
+    {
+      "id": "mark_dixian",
+      "target": {
+        "kind": "marks",
+        "id": "mark_dixian"
+      },
+      "icon": "icon-3620"
+    },
+    {
+      "id": "mark_kongbu",
+      "target": {
+        "kind": "marks",
+        "id": "mark_kongbu"
+      },
+      "icon": "icon-3679"
+    },
+    {
+      "id": "mark_shapo",
+      "target": {
+        "kind": "marks",
+        "id": "mark_shapo"
+      },
+      "icon": "icon-3666"
+    },
+    {
+      "id": "mark_xueyi",
+      "target": {
+        "kind": "marks",
+        "id": "mark_xueyi"
+      },
+      "icon": "icon-3468"
+    },
+    {
+      "id": "mark_yinyueyinji",
+      "target": {
+        "kind": "marks",
+        "id": "mark_yinyueyinji"
+      },
+      "icon": "icon-3688"
+    },
+    {
+      "id": "pet_yuese",
+      "target": {
+        "kind": "species",
+        "id": "pet_yuese"
+      },
+      "icon": "pet-icon",
+      "portrait": "pet-portrait",
+      "cry": "pet-cry",
+      "battle": {
+        "renderer": "seer2-swf",
+        "source": "pet-fight",
+        "fallback": "pet-portrait"
+      }
+    },
+    {
+      "id": "skill_baolihuangquan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_baolihuangquan"
+      },
+      "sfx": "sfx-01_1_001",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_buhuolinghun",
+      "target": {
+        "kind": "skills",
+        "id": "skill_buhuolinghun"
+      },
+      "sfx": "sfx-01_1_001",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_fenlingtianqu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_fenlingtianqu"
+      },
+      "sfx": "sfx-01_1_003",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_huankongshengzhan",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huankongshengzhan"
+      },
+      "sfx": "sfx-01_2_003",
+      "vfx": "vfx-18_2_010"
+    },
+    {
+      "id": "skill_huiguiyuandian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_huiguiyuandian"
+      },
+      "sfx": "sfx-01_3_001",
+      "vfx": "vfx-18_3_016"
+    },
+    {
+      "id": "skill_jinglingwangzhinu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_jinglingwangzhinu"
+      },
+      "sfx": "sfx-14331",
+      "vfx": "vfx-02_3_009"
+    },
+    {
+      "id": "skill_lingyikongbu",
+      "target": {
+        "kind": "skills",
+        "id": "skill_lingyikongbu"
+      },
+      "vfx": "vfx-18_3_016"
+    },
+    {
+      "id": "skill_nishixingzhen",
+      "target": {
+        "kind": "skills",
+        "id": "skill_nishixingzhen"
+      },
+      "sfx": "sfx-01_1_001",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_qingtianxiuluo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_qingtianxiuluo"
+      },
+      "sfx": "sfx-01_2_001",
+      "vfx": "vfx-18_2_010"
+    },
+    {
+      "id": "skill_shenglingmieshi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shenglingmieshi"
+      },
+      "sfx": "sfx-01_1_001",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_shengmingtongdao",
+      "target": {
+        "kind": "skills",
+        "id": "skill_shengmingtongdao"
+      },
+      "sfx": "sfx-01_1_001",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_wangzhedizhen",
+      "target": {
+        "kind": "skills",
+        "id": "skill_wangzhedizhen"
+      },
+      "sfx": "sfx-01_1_003",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_wangzhelunxian",
+      "target": {
+        "kind": "skills",
+        "id": "skill_wangzhelunxian"
+      },
+      "sfx": "sfx-01_2_003",
+      "vfx": "vfx-18_2_010"
+    },
+    {
+      "id": "skill_wangzhexueni",
+      "target": {
+        "kind": "skills",
+        "id": "skill_wangzhexueni"
+      },
+      "sfx": "sfx-01_1_001",
+      "vfx": "vfx-18_1_018"
+    },
+    {
+      "id": "skill_wangzhexueyi",
+      "target": {
+        "kind": "skills",
+        "id": "skill_wangzhexueyi"
+      },
+      "sfx": "sfx-01_3_001",
+      "vfx": "vfx-18_3_016"
+    },
+    {
+      "id": "skill_yinyueyinji",
+      "target": {
+        "kind": "skills",
+        "id": "skill_yinyueyinji"
+      },
+      "vfx": "vfx-18_3_016"
+    },
+    {
+      "id": "skill_zhenshinikongbo",
+      "target": {
+        "kind": "skills",
+        "id": "skill_zhenshinikongbo"
+      },
+      "sfx": "sfx-14331",
+      "vfx": "vfx-02_1_003"
+    }
+  ],
+  "defaultLocale": "zh-CN",
+  "resources": [
+    {
+      "kind": "file",
+      "id": "icon-3468",
+      "source": "assets/image/3468.png",
+      "sha256": "ce89930beb662fadcb156c5c17e73b5ef4d7f5d2e497f92e2684af53d0c414bd",
+      "bytes": 6271,
+      "mime": "image/png"
+    },
+    {
+      "kind": "file",
+      "id": "icon-3620",
+      "source": "assets/image/3620.png",
+      "sha256": "aebdd30bbb0fae7f094b577a1345993b90b47feae6a736e7cccba66d211091ef",
+      "bytes": 5387,
+      "mime": "image/png"
+    },
+    {
+      "kind": "file",
+      "id": "icon-3666",
+      "source": "assets/image/3666.png",
+      "sha256": "5aaed020d44471f39f83ec10fdc1df539d3d60633840ec36b5236714c8e418a5",
+      "bytes": 9845,
+      "mime": "image/png"
+    },
+    {
+      "kind": "file",
+      "id": "icon-3679",
+      "source": "assets/image/3679.png",
+      "sha256": "0052bd6dbf7b097ebd48037438a76a51736856191285982f7134e34a23a91b85",
+      "bytes": 7474,
+      "mime": "image/png"
+    },
+    {
+      "kind": "file",
+      "id": "icon-3688",
+      "source": "assets/image/3688.png",
+      "sha256": "ab6cc36126d3990c39cad31283e3d1504d019c0b22a2c93c3d8b9aad5eacb781",
+      "bytes": 6754,
+      "mime": "image/png"
+    },
+    {
+      "kind": "file",
+      "id": "pet-cry",
+      "source": "assets/pet/1000.mp3",
+      "sha256": "27ffa2b8b7fa02cfe812f75ca5b6a98d2ae8598e99939a247029b8868b6a35e4",
+      "bytes": 5421,
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "file",
+      "id": "pet-fight",
+      "source": "assets/pet/1000.swf",
+      "sha256": "65e63e4b5e2abb46a6841607b63adc3219c55ae18a5421d29a61603eeba86745",
+      "bytes": 366488,
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "file",
+      "id": "pet-icon",
+      "source": "assets/pet/icon.png",
+      "sha256": "8b99729f05d2c5268d58f1f05737c83578a7b703ec46b50e8d0896bf734807a0",
+      "bytes": 59026,
+      "mime": "image/png"
+    },
+    {
+      "kind": "file",
+      "id": "pet-portrait",
+      "source": "assets/pet/portrait.png",
+      "sha256": "a75cbc2cfe2335cc64536ea9dba123762b1bf6ca1ed9c7006f0c1a1c1c4b5398",
+      "bytes": 189616,
+      "mime": "image/png"
+    },
+    {
+      "kind": "file",
+      "id": "sfx-01_1_001",
+      "source": "assets/audio/01_1_001.mp3",
+      "sha256": "32d8fe8d21172da9bfcd3e40b748e55af017c4ea17f2162ea5dc1e47ce959e02",
+      "bytes": 29244,
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "file",
+      "id": "sfx-01_1_003",
+      "source": "assets/audio/01_1_003.mp3",
+      "sha256": "1fe5f506b212ef00b5da8196c54a21aa82d207243de0d48eb6423e19ec1e4eba",
+      "bytes": 18765,
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "file",
+      "id": "sfx-01_2_001",
+      "source": "assets/audio/01_2_001.mp3",
+      "sha256": "fd2dc826c66f4dd181624a58222aade9fd8efce8c76093046cbc23d7738ddc32",
+      "bytes": 20070,
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "file",
+      "id": "sfx-01_2_003",
+      "source": "assets/audio/01_2_003.mp3",
+      "sha256": "23638c1cba1c15dafa876b66f56dc040daa8fa5d73146bbeb1dcd53d47f1dc8d",
+      "bytes": 22572,
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "file",
+      "id": "sfx-01_3_001",
+      "source": "assets/audio/01_3_001.mp3",
+      "sha256": "5ebe767256c8b3142a2c7fa9c6b771da634f62bc2bfdb4a390413a7267d4a86d",
+      "bytes": 33831,
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "file",
+      "id": "sfx-14331",
+      "source": "assets/audio/14331.mp3",
+      "sha256": "a8e52f66be4145441417b0863d67737584530bcd353eb8943294f82a534766a1",
+      "bytes": 209334,
+      "mime": "audio/mpeg"
+    },
+    {
+      "kind": "file",
+      "id": "vfx-02_1_003",
+      "source": "assets/swf/02_1_003.swf",
+      "sha256": "4882ab8f5f0d4c12816c7e0250340b284ef1ae96a440a208adbbf4d8d5d4881e",
+      "bytes": 12942,
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "file",
+      "id": "vfx-02_3_009",
+      "source": "assets/swf/02_3_009.swf",
+      "sha256": "b523b37a22faa3438b42b0626f3a5462d5c33d81b4bd44cb8bca2bc722d07cb2",
+      "bytes": 8102,
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "file",
+      "id": "vfx-18_1_018",
+      "source": "assets/swf/18_1_018.swf",
+      "sha256": "4130e6ea38fe0eaaedc86ba1afee2f8aa0010de93de0b345a1d674363cf13745",
+      "bytes": 1355,
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "file",
+      "id": "vfx-18_2_010",
+      "source": "assets/swf/18_2_010.swf",
+      "sha256": "358b3e0ba186ab428e7ec0f771910c07345c72b4b10b3407ac7b5b2a86cf0ca6",
+      "bytes": 7311,
+      "mime": "application/x-shockwave-flash"
+    },
+    {
+      "kind": "file",
+      "id": "vfx-18_3_016",
+      "source": "assets/swf/18_3_016.swf",
+      "sha256": "84367e039d112b5e1fef73c5d6a2f4395f52a11b73892c4ad83f9b9f50a1b228",
+      "bytes": 13308,
+      "mime": "application/x-shockwave-flash"
+    }
+  ],
+  "locales": {
+    "zh-CN": {
+      "mark": {
+        "mark_ability_wangzhe": {
+          "name": "王者",
+          "description": "在场时怒气不低于30 免疫对手施加的状态"
+        },
+        "mark_emblem_wangzhe": {
+          "name": "王者",
+          "description": "逆世星阵优先施加目标尚未持有的不良状态"
+        },
+        "mark_xueyi": {
+          "name": "血衣",
+          "description": "每层抵挡1点伤害 解除时持有者体力降至1点"
+        },
+        "mark_shapo": {
+          "name": "沙魄",
+          "description": "下一招必中 若为攻击技则必定暴击"
+        },
+        "mark_yinyueyinji": {
+          "name": "银月印记",
+          "description": "下一个上场的队友在上场回合获得70%闪避"
+        },
+        "mark_kongbu": {
+          "name": "空步",
+          "description": "下回合吸收攻击伤害 每次吸收有35%概率反弹"
+        },
+        "mark_dixian": {
+          "name": "地陷",
+          "description": "下回合攻击技能无效"
+        }
+      },
+      "skill": {
+        "skill_shengmingtongdao": {
+          "name": "生命通道",
+          "description": "附加目标当前体力13%的伤害 并回复等量体力 上限100点"
+        },
+        "skill_huiguiyuandian": {
+          "name": "回归原点",
+          "description": "双方各回复最大体力的50%"
+        },
+        "skill_wangzhexueyi": {
+          "name": "王者血衣",
+          "description": "将当前体力化为血衣 再次使用解除 血衣消失时体力降至1点"
+        },
+        "skill_wangzhexueni": {
+          "name": "王者血逆",
+          "description": "回满怒气 消耗与实际回复量相同的体力"
+        },
+        "skill_huankongshengzhan": {
+          "name": "幻空圣斩",
+          "description": "自身怒气高于50时威力增加50"
+        },
+        "skill_fenlingtianqu": {
+          "name": "焚灵天躯",
+          "description": ""
+        },
+        "skill_wangzhedizhen": {
+          "name": "王者地震",
+          "description": "目标有能力弱化时伤害提高50%"
+        },
+        "skill_wangzhelunxian": {
+          "name": "王者沦陷",
+          "description": "使目标下回合攻击技能无效 连续使用无效"
+        },
+        "skill_buhuolinghun": {
+          "name": "捕获灵魂",
+          "description": "击败对手后 下一个技能必中 若为攻击技能则必定暴击"
+        },
+        "skill_baolihuangquan": {
+          "name": "暴戾皇拳",
+          "description": "目标每级能力强化使本招暴击率提高20个百分点"
+        },
+        "skill_yinyueyinji": {
+          "name": "银月印记",
+          "description": "回复最大体力的25% 下一个上场的队友在上场回合获得70%闪避"
+        },
+        "skill_lingyikongbu": {
+          "name": "灵翼空步",
+          "description": "下回合吸收攻击伤害 每次吸收有35%概率反弹 连续使用无效"
+        },
+        "skill_zhenshinikongbo": {
+          "name": "震世逆空波",
+          "description": "先制+4 无视防御强化和护盾"
+        },
+        "skill_nishixingzhen": {
+          "name": "逆世星阵",
+          "description": "先制+4 随机施加一种不良状态"
+        },
+        "skill_qingtianxiuluo": {
+          "name": "擎天修罗",
+          "description": "先制+4 清除对手能力强化"
+        },
+        "skill_shenglingmieshi": {
+          "name": "圣灵瀎世",
+          "description": "先制+4 必定暴击"
+        },
+        "skill_jinglingwangzhinu": {
+          "name": "精灵王之怒",
+          "description": "本次伤害不低于技能威力"
+        }
+      },
+      "species": {
+        "pet_yuese": {
+          "name": "约瑟",
+          "description": "集齐十七王魄后觉醒的精灵王。"
+        }
+      }
+    }
+  }
+}
