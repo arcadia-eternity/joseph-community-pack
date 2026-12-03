@@ -1,6 +1,6 @@
 {
   "name": "@arcadia-eternity/joseph-community",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "private": true,
   "files": [
@@ -45,6 +45,6 @@
     "arcadia": "^6.3.0"
   },
   "dependencies": {
-    "@arcadia-eternity/data-pack-base": "6.2.0"
+    "@arcadia-eternity/data-pack-base": "^6.2.0"
   }
 }
