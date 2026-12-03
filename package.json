@@ -1,6 +1,6 @@
 {
   "name": "@arcadia-eternity/joseph-community",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "精灵王约瑟社区复刻包",
   "license": "MIT",
   "type": "module",
@@ -18,7 +18,7 @@
     "effectArtifact": "dist/arcadia-effects.json"
   },
   "dependencies": {
-    "@arcadia-eternity/data-pack-base": "6.2.0"
+    "@arcadia-eternity/data-pack-base": "^6.2.0"
   },
   "repository": {
     "type": "git",

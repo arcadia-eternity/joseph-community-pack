@@ -24,7 +24,7 @@ npm exec -- arcadia-content workspace . release --execute
 | 银月印记 | 同一技能的 `effect` 引用 `effect_skill_heal_self_quarter`，`behaviors` 引用本包的 `grant-silver-moon` | 一次命中同时触发主包的四分之一回血与社区包的换场印记。 |
 | 空步、王者等专属机制 | 从 `@arcadia-eternity/content-sdk` 导入 `ops`、`conditions`、`targets`、`contexts`、`defineEffectState`。用 `@effect` 和 `@on` 注册，需要跨阶段处理时可用 `defineCodeEffect`。 | SDK 将专属效果编译成随包安装的工件。空步的计数保存在技能实例上。 |
 
-基础包作为运行依赖固定到 6.2.0。开发用 SDK 固定到 6.3.0，这个版本公开了 `OnSkillAttempt` 和按当前来源读写状态的 API。基础包源码里的 `@effectGroup` 属于另一条注册入口，`src/effects/shared` 下的内部函数也没有作为基础包的 npm 子路径导出。独立资料包能直接引用已注册效果的 ID。
+基础包运行依赖为 `^6.2.0`，支持从 6.2.0 起的 6.x 稳定版。开发用 SDK 固定到 6.3.0，这个版本公开了 `OnSkillAttempt` 和按当前来源读写状态的 API。基础包源码里的 `@effectGroup` 属于另一条注册入口，`src/effects/shared` 下的内部函数也没有作为基础包的 npm 子路径导出。独立资料包能直接引用已注册效果的 ID。
 
 ## 复刻口径
 
