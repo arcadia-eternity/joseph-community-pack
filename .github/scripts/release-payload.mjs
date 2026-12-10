@@ -32,6 +32,7 @@ export function releasePayload(source, included, presentation) {
     'type',
     'engines',
     'arcadia',
+    'arcadiaDisplayName',
     'dependencies',
     'optionalDependencies',
     'peerDependencies',
