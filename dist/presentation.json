@@ -233,164 +233,164 @@
   "defaultLocale": "zh-CN",
   "resources": [
     {
-      "kind": "file",
       "id": "icon-3468",
+      "kind": "file",
       "source": "assets/image/3468.png",
-      "sha256": "ce89930beb662fadcb156c5c17e73b5ef4d7f5d2e497f92e2684af53d0c414bd",
+      "mime": "image/png",
       "bytes": 6271,
-      "mime": "image/png"
+      "sha256": "ce89930beb662fadcb156c5c17e73b5ef4d7f5d2e497f92e2684af53d0c414bd"
     },
     {
-      "kind": "file",
       "id": "icon-3620",
+      "kind": "file",
       "source": "assets/image/3620.png",
-      "sha256": "aebdd30bbb0fae7f094b577a1345993b90b47feae6a736e7cccba66d211091ef",
+      "mime": "image/png",
       "bytes": 5387,
-      "mime": "image/png"
+      "sha256": "aebdd30bbb0fae7f094b577a1345993b90b47feae6a736e7cccba66d211091ef"
     },
     {
-      "kind": "file",
       "id": "icon-3666",
+      "kind": "file",
       "source": "assets/image/3666.png",
-      "sha256": "5aaed020d44471f39f83ec10fdc1df539d3d60633840ec36b5236714c8e418a5",
+      "mime": "image/png",
       "bytes": 9845,
-      "mime": "image/png"
+      "sha256": "5aaed020d44471f39f83ec10fdc1df539d3d60633840ec36b5236714c8e418a5"
     },
     {
-      "kind": "file",
       "id": "icon-3679",
+      "kind": "file",
       "source": "assets/image/3679.png",
-      "sha256": "0052bd6dbf7b097ebd48037438a76a51736856191285982f7134e34a23a91b85",
+      "mime": "image/png",
       "bytes": 7474,
-      "mime": "image/png"
+      "sha256": "0052bd6dbf7b097ebd48037438a76a51736856191285982f7134e34a23a91b85"
     },
     {
-      "kind": "file",
       "id": "icon-3688",
+      "kind": "file",
       "source": "assets/image/3688.png",
-      "sha256": "ab6cc36126d3990c39cad31283e3d1504d019c0b22a2c93c3d8b9aad5eacb781",
+      "mime": "image/png",
       "bytes": 6754,
-      "mime": "image/png"
+      "sha256": "ab6cc36126d3990c39cad31283e3d1504d019c0b22a2c93c3d8b9aad5eacb781"
     },
     {
-      "kind": "file",
       "id": "pet-cry",
+      "kind": "file",
       "source": "assets/pet/1000.mp3",
-      "sha256": "27ffa2b8b7fa02cfe812f75ca5b6a98d2ae8598e99939a247029b8868b6a35e4",
+      "mime": "audio/mpeg",
       "bytes": 5421,
-      "mime": "audio/mpeg"
+      "sha256": "27ffa2b8b7fa02cfe812f75ca5b6a98d2ae8598e99939a247029b8868b6a35e4"
     },
     {
-      "kind": "file",
       "id": "pet-fight",
+      "kind": "file",
       "source": "assets/pet/1000.swf",
-      "sha256": "65e63e4b5e2abb46a6841607b63adc3219c55ae18a5421d29a61603eeba86745",
+      "mime": "application/x-shockwave-flash",
       "bytes": 366488,
-      "mime": "application/x-shockwave-flash"
+      "sha256": "65e63e4b5e2abb46a6841607b63adc3219c55ae18a5421d29a61603eeba86745"
     },
     {
-      "kind": "file",
       "id": "pet-icon",
+      "kind": "file",
       "source": "assets/pet/icon.png",
-      "sha256": "8b99729f05d2c5268d58f1f05737c83578a7b703ec46b50e8d0896bf734807a0",
+      "mime": "image/png",
       "bytes": 59026,
-      "mime": "image/png"
+      "sha256": "8b99729f05d2c5268d58f1f05737c83578a7b703ec46b50e8d0896bf734807a0"
     },
     {
-      "kind": "file",
       "id": "pet-portrait",
+      "kind": "file",
       "source": "assets/pet/portrait.png",
-      "sha256": "a75cbc2cfe2335cc64536ea9dba123762b1bf6ca1ed9c7006f0c1a1c1c4b5398",
+      "mime": "image/png",
       "bytes": 189616,
-      "mime": "image/png"
+      "sha256": "a75cbc2cfe2335cc64536ea9dba123762b1bf6ca1ed9c7006f0c1a1c1c4b5398"
     },
     {
-      "kind": "file",
       "id": "sfx-01_1_001",
+      "kind": "file",
       "source": "assets/audio/01_1_001.mp3",
-      "sha256": "32d8fe8d21172da9bfcd3e40b748e55af017c4ea17f2162ea5dc1e47ce959e02",
+      "mime": "audio/mpeg",
       "bytes": 29244,
-      "mime": "audio/mpeg"
+      "sha256": "32d8fe8d21172da9bfcd3e40b748e55af017c4ea17f2162ea5dc1e47ce959e02"
     },
     {
-      "kind": "file",
       "id": "sfx-01_1_003",
+      "kind": "file",
       "source": "assets/audio/01_1_003.mp3",
-      "sha256": "1fe5f506b212ef00b5da8196c54a21aa82d207243de0d48eb6423e19ec1e4eba",
+      "mime": "audio/mpeg",
       "bytes": 18765,
-      "mime": "audio/mpeg"
+      "sha256": "1fe5f506b212ef00b5da8196c54a21aa82d207243de0d48eb6423e19ec1e4eba"
     },
     {
-      "kind": "file",
       "id": "sfx-01_2_001",
+      "kind": "file",
       "source": "assets/audio/01_2_001.mp3",
-      "sha256": "fd2dc826c66f4dd181624a58222aade9fd8efce8c76093046cbc23d7738ddc32",
+      "mime": "audio/mpeg",
       "bytes": 20070,
-      "mime": "audio/mpeg"
+      "sha256": "fd2dc826c66f4dd181624a58222aade9fd8efce8c76093046cbc23d7738ddc32"
     },
     {
-      "kind": "file",
       "id": "sfx-01_2_003",
+      "kind": "file",
       "source": "assets/audio/01_2_003.mp3",
-      "sha256": "23638c1cba1c15dafa876b66f56dc040daa8fa5d73146bbeb1dcd53d47f1dc8d",
+      "mime": "audio/mpeg",
       "bytes": 22572,
-      "mime": "audio/mpeg"
+      "sha256": "23638c1cba1c15dafa876b66f56dc040daa8fa5d73146bbeb1dcd53d47f1dc8d"
     },
     {
-      "kind": "file",
       "id": "sfx-01_3_001",
+      "kind": "file",
       "source": "assets/audio/01_3_001.mp3",
-      "sha256": "5ebe767256c8b3142a2c7fa9c6b771da634f62bc2bfdb4a390413a7267d4a86d",
+      "mime": "audio/mpeg",
       "bytes": 33831,
-      "mime": "audio/mpeg"
+      "sha256": "5ebe767256c8b3142a2c7fa9c6b771da634f62bc2bfdb4a390413a7267d4a86d"
     },
     {
-      "kind": "file",
       "id": "sfx-14331",
+      "kind": "file",
       "source": "assets/audio/14331.mp3",
-      "sha256": "a8e52f66be4145441417b0863d67737584530bcd353eb8943294f82a534766a1",
+      "mime": "audio/mpeg",
       "bytes": 209334,
-      "mime": "audio/mpeg"
+      "sha256": "a8e52f66be4145441417b0863d67737584530bcd353eb8943294f82a534766a1"
     },
     {
-      "kind": "file",
       "id": "vfx-02_1_003",
+      "kind": "file",
       "source": "assets/swf/02_1_003.swf",
-      "sha256": "4882ab8f5f0d4c12816c7e0250340b284ef1ae96a440a208adbbf4d8d5d4881e",
+      "mime": "application/x-shockwave-flash",
       "bytes": 12942,
-      "mime": "application/x-shockwave-flash"
+      "sha256": "4882ab8f5f0d4c12816c7e0250340b284ef1ae96a440a208adbbf4d8d5d4881e"
     },
     {
-      "kind": "file",
       "id": "vfx-02_3_009",
+      "kind": "file",
       "source": "assets/swf/02_3_009.swf",
-      "sha256": "b523b37a22faa3438b42b0626f3a5462d5c33d81b4bd44cb8bca2bc722d07cb2",
+      "mime": "application/x-shockwave-flash",
       "bytes": 8102,
-      "mime": "application/x-shockwave-flash"
+      "sha256": "b523b37a22faa3438b42b0626f3a5462d5c33d81b4bd44cb8bca2bc722d07cb2"
     },
     {
-      "kind": "file",
       "id": "vfx-18_1_018",
+      "kind": "file",
       "source": "assets/swf/18_1_018.swf",
-      "sha256": "4130e6ea38fe0eaaedc86ba1afee2f8aa0010de93de0b345a1d674363cf13745",
+      "mime": "application/x-shockwave-flash",
       "bytes": 1355,
-      "mime": "application/x-shockwave-flash"
+      "sha256": "4130e6ea38fe0eaaedc86ba1afee2f8aa0010de93de0b345a1d674363cf13745"
     },
     {
-      "kind": "file",
       "id": "vfx-18_2_010",
+      "kind": "file",
       "source": "assets/swf/18_2_010.swf",
-      "sha256": "358b3e0ba186ab428e7ec0f771910c07345c72b4b10b3407ac7b5b2a86cf0ca6",
+      "mime": "application/x-shockwave-flash",
       "bytes": 7311,
-      "mime": "application/x-shockwave-flash"
+      "sha256": "358b3e0ba186ab428e7ec0f771910c07345c72b4b10b3407ac7b5b2a86cf0ca6"
     },
     {
-      "kind": "file",
       "id": "vfx-18_3_016",
+      "kind": "file",
       "source": "assets/swf/18_3_016.swf",
-      "sha256": "84367e039d112b5e1fef73c5d6a2f4395f52a11b73892c4ad83f9b9f50a1b228",
+      "mime": "application/x-shockwave-flash",
       "bytes": 13308,
-      "mime": "application/x-shockwave-flash"
+      "sha256": "84367e039d112b5e1fef73c5d6a2f4395f52a11b73892c4ad83f9b9f50a1b228"
     }
   ],
   "locales": {
