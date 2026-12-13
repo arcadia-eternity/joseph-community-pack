@@ -448,7 +448,7 @@
         },
         "skill_fenlingtianqu": {
           "name": "焚灵天躯",
-          "description": ""
+          "description": "消耗100点怒气，发动威力为175的物理攻击"
         },
         "skill_wangzhedizhen": {
           "name": "王者地震",
