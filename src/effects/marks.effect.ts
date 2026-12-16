@@ -4,7 +4,6 @@ import {
   defineCodeEffect,
   defineEffectState,
   effect,
-  on,
   ops,
   targets,
   EffectTrigger as T,
@@ -19,6 +18,7 @@ export class MinimumRage {
       id: id('minimum-rage'),
       sourceKind: 'petMark',
       triggers: [T.OnBattleStart, T.OnOwnerSwitchIn, T.BeforeRageGain, T.BeforeRageLoss, T.BeforeRageSet],
+      operations: [{ operation: 'setRage', target: 'self' }, 'setMinimumRageBalance'],
       apply(ctx) {
         if (!conditions.ownerIsActive(ctx)) return
         if (ctx.trigger === T.OnBattleStart || ctx.trigger === T.OnOwnerSwitchIn) {
@@ -34,35 +34,56 @@ export class MinimumRage {
 
 @effect({ id: 'block-opposing-marks', sourceKind: 'petMark' })
 export class BlockOpposingMarks {
-  @on(T.OnBeforeAddMark)
-  static block(ctx: Frame<T.OnBeforeAddMark>) {
-    const opponent = ctx.read(targets.opponentPlayer.first())
-    if (
-      opponent &&
-      conditions.ownerReceivesMark(ctx) &&
-      opponent.team.some(pet => pet === ctx.parent.parent.source.owner)
-    )
-      ops.disableContext()(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('block-opposing-marks'),
+      sourceKind: 'petMark',
+      triggers: [T.OnBeforeAddMark],
+      operations: ['disableContext'],
+      apply(ctx) {
+        const opponent = ctx.read(targets.opponentPlayer.first())
+        if (
+          opponent &&
+          conditions.ownerReceivesMark(ctx) &&
+          opponent.team.some(pet => pet === ctx.parent.parent.source.owner)
+        )
+          ops.disableContext()(ctx, [ctx.parent])
+      },
+    })
   }
 }
 
 @effect({ id: 'one-hp-on-shield-loss', sourceKind: 'petMark' })
 export class OneHpOnShieldLoss {
-  @on(T.OnMarkDestroy)
-  static settle(ctx: Frame<T.OnMarkDestroy>) {
-    const pet = ctx.read(targets.ownerPet.first())
-    if (pet && pet.currentHp > 1) targets.ownerPet.property('currentHp').apply(ops.assign(1))(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('one-hp-on-shield-loss'),
+      sourceKind: 'petMark',
+      triggers: [T.OnMarkDestroy],
+      operations: ['assign'],
+      apply(ctx) {
+        const pet = ctx.read(targets.ownerPet.first())
+        if (pet && pet.currentHp > 1) targets.ownerPet.property('currentHp').apply(ops.assign(1))(ctx)
+      },
+    })
   }
 }
 
 @effect({ id: 'next-hit-critical', sourceKind: 'petMark' })
 export class NextHitCritical {
-  @on(T.AfterUseSkillCheck)
-  static apply(ctx: Frame<T.AfterUseSkillCheck>) {
-    if (!conditions.ownerUsesSkill(ctx)) return
-    ops.setSureHit(1)(ctx, [ctx.parent])
-    if (ctx.parent.category !== 'Status') ops.setSureCrit(1)(ctx, [ctx.parent])
-    targets.sourceMark.apply(ops.removeMark())(ctx)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('next-hit-critical'),
+      sourceKind: 'petMark',
+      triggers: [T.AfterUseSkillCheck],
+      operations: ['setSureHit', 'setSureCrit', { operation: 'removeMark', target: 'self' }],
+      apply(ctx) {
+        if (!conditions.ownerUsesSkill(ctx)) return
+        ops.setSureHit(1)(ctx, [ctx.parent])
+        if (ctx.parent.category !== 'Status') ops.setSureCrit(1)(ctx, [ctx.parent])
+        targets.sourceMark.apply(ops.removeMark())(ctx)
+      },
+    })
   }
 }
 
@@ -70,16 +91,27 @@ const moonTurn = defineEffectState({ id: 'joseph-community:moon-entry-turn', typ
 
 @effect({ id: 'evasion-on-transfer', sourceKind: 'petMark' })
 export class EvasionOnTransfer {
-  @on(T.OnOwnerSwitchIn)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('evasion-on-transfer'),
+      sourceKind: 'petMark',
+      triggers: [T.OnOwnerSwitchIn, T.AfterUseSkillCheck, T.TurnEnd],
+      operations: ['add', { operation: 'removeMark', target: 'self' }],
+      apply(ctx) {
+        if (ctx.trigger === T.OnOwnerSwitchIn) return EvasionOnTransfer.enter(ctx)
+        if (ctx.trigger === T.AfterUseSkillCheck) return EvasionOnTransfer.evade(ctx)
+        if (ctx.trigger === T.TurnEnd) return EvasionOnTransfer.expire(ctx)
+      },
+    })
+  }
+
   static enter(ctx: Frame<T.OnOwnerSwitchIn>) {
     ctx.ops.setEffectState(moonTurn, ctx.parent.battle.currentTurn)
   }
-  @on(T.AfterUseSkillCheck)
   static evade(ctx: Frame<T.AfterUseSkillCheck>) {
     if (conditions.ownerIsSkillTarget(ctx) && ctx.getEffectState(moonTurn) === ctx.parent.battle.currentTurn)
       contexts.skillUse.property('evasion').apply(ops.add(70))(ctx)
   }
-  @on(T.TurnEnd)
   static expire(ctx: Frame<T.TurnEnd>) {
     if (ctx.getEffectState(moonTurn) >= 0) targets.sourceMark.apply(ops.removeMark())(ctx)
   }
@@ -87,12 +119,23 @@ export class EvasionOnTransfer {
 
 @effect({ id: 'prevent-and-reflect-next-round', sourceKind: 'petMark' })
 export class PreventAndReflectNextRound {
-  @on(T.OnDamageReplacement)
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('prevent-and-reflect-next-round'),
+      sourceKind: 'petMark',
+      triggers: [T.OnDamageReplacement, T.OnDamagePrevented],
+      operations: ['preventDamage', 'dealDamage'],
+      apply(ctx) {
+        if (ctx.trigger === T.OnDamageReplacement) return PreventAndReflectNextRound.prevent(ctx)
+        if (ctx.trigger === T.OnDamagePrevented) return PreventAndReflectNextRound.reflect(ctx)
+      },
+    })
+  }
+
   static prevent(ctx: Frame<T.OnDamageReplacement>) {
     if (conditions.selfBeDamaged(ctx) && conditions.markInCountingRound(ctx) && ctx.parent.origin.trigger !== 'effect')
       ops.preventDamage()(ctx, [ctx.parent])
   }
-  @on(T.OnDamagePrevented)
   static reflect(ctx: Frame<T.OnDamagePrevented>) {
     const mark = ctx.read(targets.sourceMark.first())
     if (!mark || !conditions.selfBeDamaged(ctx)) return
@@ -107,9 +150,16 @@ export class PreventAndReflectNextRound {
 
 @effect({ id: 'disable-attacks-next-round', sourceKind: 'petMark' })
 export class DisableAttacksNextRound {
-  @on(T.BeforeUseSkillCheck)
-  static prevent(ctx: Frame<T.BeforeUseSkillCheck>) {
-    if (conditions.ownerUsesSkill(ctx) && conditions.markInCountingRound(ctx) && ctx.parent.category !== 'Status')
-      ops.disableContext()(ctx, [ctx.parent])
+  static create(content: EffectModuleContext) {
+    return defineCodeEffect({
+      id: content.id('disable-attacks-next-round'),
+      sourceKind: 'petMark',
+      triggers: [T.BeforeUseSkillCheck],
+      operations: ['disableContext'],
+      apply(ctx) {
+        if (conditions.ownerUsesSkill(ctx) && conditions.markInCountingRound(ctx) && ctx.parent.category !== 'Status')
+          ops.disableContext()(ctx, [ctx.parent])
+      },
+    })
   }
 }
