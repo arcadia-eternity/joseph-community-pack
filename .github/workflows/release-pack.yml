@@ -2,6 +2,9 @@ name: Release content pack
 # Run from the source branch. The verified archive is committed to the release branch and tagged v<version>;
 # Git dependencies such as git+https://github.com/<owner>/<repo>.git#semver:^1.0.0 install that commit.
 on:
+  push:
+    branches: [main]
+    paths: [package.json]
   workflow_dispatch:
     inputs:
       source_commit:
@@ -19,13 +22,14 @@ on:
       publish_npm:
         description: Publish the verified archive to npm
         type: boolean
-        default: false
+        default: true
 permissions: {}
 concurrency:
   group: release-pack-${{ github.ref }}
   cancel-in-progress: false
 jobs:
   prepare:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'chore(release): publish v')
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -39,7 +43,7 @@ jobs:
       - name: Select the release version
         id: version
         env:
-          SOURCE_COMMIT: ${{ inputs.source_commit }}
+          SOURCE_COMMIT: ${{ github.event_name == 'push' && github.sha || inputs.source_commit }}
           EXPECTED_INTEGRITY: ${{ inputs.expected_integrity }}
         run: |
           test "$GITHUB_REF_TYPE" = branch && test "$GITHUB_REF_NAME" != release || { echo "::error::Run from the source branch."; exit 1; }
@@ -112,7 +116,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           npx --offline arcadia-content release git release-output/*.tgz --push
   github:
-    if: inputs.publish_github_release
+    if: github.event_name == 'push' || inputs.publish_github_release
     needs: release
     runs-on: ubuntu-latest
     permissions:
@@ -129,7 +133,7 @@ jobs:
           tag="v$(tar -xOf ./*.tgz package/package.json | node -p 'JSON.parse(require("fs").readFileSync(0, "utf8")).version')"
           gh release create "$tag" ./*.tgz SHA512SUMS --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes
   npm:
-    if: inputs.publish_npm
+    if: github.event_name == 'push' || inputs.publish_npm
     needs: release
     runs-on: ubuntu-latest
     permissions:
