@@ -49,9 +49,9 @@
   },
   "engines": {
     "node": ">=24 <25",
-    "arcadia": "^6.3.0"
+    "arcadia": "^6.29.0"
   },
   "dependencies": {
-    "@arcadia-eternity/data-pack-base": "^6.2.0"
+    "@arcadia-eternity/data-pack-base": "^6.12.0"
   }
 }
