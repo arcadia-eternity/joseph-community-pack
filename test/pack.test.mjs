@@ -58,7 +58,11 @@ async function scenario(t, moves, opponent = 'joseph', extra = false) {
       player.setDisabledSelections(player.getAvailableSkills())
       return { type: 'do-nothing', player: player.id }
     }
-    if (name === 'switch') return { type: 'switch-pet', player: player.id, pet: player.team[1].id }
+    if (name === 'switch') {
+      const replacement = player.team.find(pet => pet !== player.activePet && pet.isAlive)
+      assert.ok(replacement)
+      return { type: 'switch-pet', player: player.id, pet: replacement.id }
+    }
     const move = player.activePet.skills.find(s => s.baseId === name)
     assert.ok(move, name)
     return {
@@ -118,11 +122,17 @@ test('银月印记 combines base healing and a community mark on the same hit', 
 })
 
 test('血衣 uses current HP and can be removed by the next cast', async t => {
-  const { a, round } = await scenario(t, ['wangzhexueyi'])
+  const { a, round } = await scenario(t, ['wangzhexueyi'], 'joseph', true)
   const pet = a.activePet
   pet.currentHp = 340
   await round(skill('wangzhexueyi'))
   assert.equal(pet.marks.find(m => m.baseId === mark('xueyi'))?.stack, 340)
+  await round('switch')
+  assert.equal(pet.currentHp, 340)
+  assert.equal(has(a.activePet, mark('xueyi')), false)
+  await round('switch')
+  assert.equal(a.activePet, pet)
+  assert.equal(pet.marks.find(m => m.baseId === mark('xueyi') && m.isActive)?.stack, 340)
   await round(skill('wangzhexueyi'))
   assert.equal(pet.currentHp, 1)
   assert.equal(has(pet, mark('xueyi')), false)
