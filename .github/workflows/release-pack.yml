@@ -4,7 +4,7 @@ name: Release content pack
 on:
   push:
     branches: [main]
-    paths: [package.json]
+    paths: [package.json, .github/workflows/release-pack.yml]
   workflow_dispatch:
     inputs:
       source_commit:
@@ -29,7 +29,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   prepare:
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'chore(release): publish v')
+    if: >-
+      github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'chore(release): publish v')
     runs-on: ubuntu-latest
     permissions:
       contents: write
