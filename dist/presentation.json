@@ -7,10 +7,7 @@
         "kind": "marks",
         "id": "mark_ability_wangzhe"
       },
-      "icon": {
-        "namespace": "base",
-        "id": "mark:default-ability"
-      }
+      "icon": "feature-icon-1355"
     },
     {
       "id": "mark_dixian",
@@ -26,10 +23,7 @@
         "kind": "marks",
         "id": "mark_emblem_wangzhe"
       },
-      "icon": {
-        "namespace": "base",
-        "id": "mark:default-emblem"
-      }
+      "icon": "emblem-icon-300355"
     },
     {
       "id": "mark_kongbu",
@@ -232,6 +226,22 @@
   ],
   "defaultLocale": "zh-CN",
   "resources": [
+    {
+      "id": "emblem-icon-300355",
+      "kind": "file",
+      "source": "assets/image/emblem-300355.png",
+      "mime": "image/png",
+      "bytes": 6005,
+      "sha256": "3c6f4455fcd663927bd211366e3cded1e137e72a8ec495249257e6b83e17cf57"
+    },
+    {
+      "id": "feature-icon-1355",
+      "kind": "file",
+      "source": "assets/image/feature-1355.png",
+      "mime": "image/png",
+      "bytes": 1592,
+      "sha256": "fad325e8c120db24f01047ad7ecb0ca48b446ea15bb6c18c7439646ebec417f2"
+    },
     {
       "id": "icon-3468",
       "kind": "file",

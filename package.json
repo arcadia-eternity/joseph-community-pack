@@ -1,6 +1,6 @@
 {
   "name": "@arcadia-eternity/joseph-community",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "精灵王约瑟社区复刻包",
   "license": "MIT",
   "type": "module",
@@ -45,6 +45,8 @@
     "assets/image/3666.png",
     "assets/image/3679.png",
     "assets/image/3688.png",
+    "assets/image/emblem-300355.png",
+    "assets/image/feature-1355.png",
     "assets/pet/1000.mp3",
     "assets/pet/1000.swf",
     "assets/pet/icon.png",
