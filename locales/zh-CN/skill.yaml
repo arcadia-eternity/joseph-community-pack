@@ -36,7 +36,7 @@ skill_lingyikongbu:
   description: 下回合吸收攻击伤害 每次吸收有35%概率反弹 连续使用无效
 skill_zhenshinikongbo:
   name: 震世逆空波
-  description: 先制+4 无视防御强化和护盾
+  description: <guaranteedHit>必中</guaranteedHit> 先制+4 无视防御强化和护盾
 skill_nishixingzhen:
   name: 逆世星阵
   description: 先制+4 随机施加一种不良状态
@@ -48,4 +48,4 @@ skill_shenglingmieshi:
   description: 先制+4 必定暴击
 skill_jinglingwangzhinu:
   name: 精灵王之怒
-  description: 本次伤害不低于技能威力
+  description: <guaranteedHit>必中</guaranteedHit> 本次伤害不低于技能威力
