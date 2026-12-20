@@ -486,7 +486,7 @@
         },
         "skill_zhenshinikongbo": {
           "name": "震世逆空波",
-          "description": "先制+4 无视防御强化和护盾"
+          "description": "<guaranteedHit>必中</guaranteedHit> 先制+4 无视防御强化和护盾"
         },
         "skill_nishixingzhen": {
           "name": "逆世星阵",
@@ -502,7 +502,7 @@
         },
         "skill_jinglingwangzhinu": {
           "name": "精灵王之怒",
-          "description": "本次伤害不低于技能威力"
+          "description": "<guaranteedHit>必中</guaranteedHit> 本次伤害不低于技能威力"
         }
       },
       "species": {
