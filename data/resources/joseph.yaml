@@ -58,3 +58,9 @@
 - id: icon-3620
   kind: image
   source: assets/image/3620.png
+- id: feature-icon-1355
+  kind: image
+  source: assets/image/feature-1355.png
+- id: emblem-icon-300355
+  kind: image
+  source: assets/image/emblem-300355.png

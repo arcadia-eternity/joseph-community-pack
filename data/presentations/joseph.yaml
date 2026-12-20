@@ -113,12 +113,12 @@
   target:
     kind: marks
     id: mark_ability_wangzhe
-  icon: { namespace: base, id: 'mark:default-ability' }
+  icon: feature-icon-1355
 - id: mark_emblem_wangzhe
   target:
     kind: marks
     id: mark_emblem_wangzhe
-  icon: { namespace: base, id: 'mark:default-emblem' }
+  icon: emblem-icon-300355
 - id: mark_xueyi
   target:
     kind: marks
