@@ -6,7 +6,7 @@ skill_huiguiyuandian:
   description: 双方各回复最大体力的50%
 skill_wangzhexueyi:
   name: 王者血衣
-  description: 将当前体力化为血衣 再次使用解除 血衣消失时体力降至1点
+  description: 先制+1 将当前体力化为血衣 再次使用解除 血衣消失时体力降至1点
 skill_wangzhexueni:
   name: 王者血逆
   description: 回满怒气 消耗与实际回复量相同的体力
