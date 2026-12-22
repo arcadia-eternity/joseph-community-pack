@@ -204,3 +204,33 @@ test('逆世星阵 applies different status marks with 王者纹章', async t =>
   assert.equal(new Set(statuses()).size, 2)
   assert.ok(has(a.activePet, mark('emblem_wangzhe')))
 })
+
+test('焚灵天躯按扣费后实际消耗的剩余怒气附伤，保留王者的30怒', async t => {
+  const { a, b, battle, round } = await scenario(t, ['fenlingtianqu'])
+  const move = project.environment.data.skills.find(s => s.id === skill('fenlingtianqu'))
+  assert.equal(move.power, 95)
+  assert.equal(move.rage, 20)
+  assert.equal(move.accuracy, 100)
+  assert.equal(move.sureHit, false)
+  const bonuses = []
+  battle.registerListener(event => {
+    if (event.type === 'DAMAGE' && event.data.target === b.activePet.id) {
+      const { modifiedDamage, originalDamage } = event.data.result
+      bonuses.push(modifiedDamage - originalDamage)
+    }
+  })
+  for (const rage of [30, 50, 51, 100]) {
+    b.activePet.currentHp = b.activePet.stat.maxHp
+    a.currentRage = rage
+    await round(skill('fenlingtianqu'))
+    assert.equal(a.currentRage, 60)
+  }
+  // A miss pays the base cost only. The normal end-of-turn gain restores 15.
+  b.activePet.attributeSystem.updateBaseValue('evasion', 100)
+  const hp = b.activePet.currentHp
+  a.currentRage = 100
+  await round(skill('fenlingtianqu'))
+  assert.equal(b.activePet.currentHp, hp)
+  assert.equal(a.currentRage, 95)
+  assert.deepEqual(bonuses, [0, 0, 1, 50])
+})

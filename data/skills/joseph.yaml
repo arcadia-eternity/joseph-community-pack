@@ -69,9 +69,12 @@
 - id: skill_fenlingtianqu
   element: ElfKing
   category: Physical
-  power: 175
-  rage: 100
+  power: 95
+  rage: 20
   accuracy: 100
+  sureHit: false
+  effect:
+    - effect_skill_clear_rage_add_fixed_damage
 - id: skill_wangzhedizhen
   element: ElfKing
   category: Physical

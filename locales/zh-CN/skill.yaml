@@ -15,7 +15,7 @@ skill_huankongshengzhan:
   description: 自身怒气高于50时威力增加50
 skill_fenlingtianqu:
   name: 焚灵天躯
-  description: 消耗100点怒气，发动威力为175的物理攻击
+  description: 命中后消耗剩余可用怒气 附加等同于额外消耗怒气的固定伤害
 skill_wangzhedizhen:
   name: 王者地震
   description: 目标有能力弱化时伤害提高50%
