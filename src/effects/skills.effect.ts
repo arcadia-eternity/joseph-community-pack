@@ -118,16 +118,16 @@ export class FillRagePayHp {
       sourceKind: 'skill',
       triggers: [T.OnHit],
       operations: [
-        { operation: 'addRage', target: 'selfPlayer' },
+        { operation: 'addRage', target: 'self' },
         { operation: 'dealDamage', target: 'self' },
       ],
       apply(ctx) {
         if (!conditions.selfUsesSkill(ctx)) return
-        const player = ctx.parent.origin
-        const before = player.currentRage
-        ops.addRage(player.maxRage - before)(ctx, [player])
-        const gained = player.currentRage - before
-        if (gained > 0) ops.dealDamage(gained)(ctx, [ctx.parent.pet])
+        const pet: Pet & { maxRage?: number } = ctx.parent.pet
+        const before = pet.currentRage
+        ops.addRage((pet.maxRage ?? ctx.parent.origin.maxRage) - before)(ctx, [pet])
+        const gained = pet.currentRage - before
+        if (gained > 0) ops.dealDamage(gained)(ctx, [pet])
       },
     })
   }
@@ -140,7 +140,7 @@ export class PowerAboveFifty {
       id: content.id('power-above-fifty'),
       sourceKind: 'skill',
       triggers: [T.BeforeHit],
-      when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.origin.currentRage > 50,
+      when: ctx => conditions.selfUsesSkill(ctx) && ctx.parent.pet.currentRage > 50,
       apply: contexts.skillUse.apply(ops.addPower(50)),
     })
   }
