@@ -646,7 +646,8 @@
       {
         "id": "mark_shapo",
         "config": {
-          "persistent": true
+          "persistent": true,
+          "keepOnSwitchOut": true
         },
         "behaviors": [
           {

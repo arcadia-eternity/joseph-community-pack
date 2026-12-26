@@ -421,7 +421,7 @@
         },
         "mark_shapo": {
           "name": "沙魄",
-          "description": "下一招<guaranteedHit>必中</guaranteedHit> 若为攻击技则<buff>必定暴击</buff>"
+          "description": "下一招<guaranteedHit>必中</guaranteedHit> 若为攻击技则<buff>必定暴击</buff>。换场保留"
         },
         "mark_yinyueyinji": {
           "name": "银月印记",
