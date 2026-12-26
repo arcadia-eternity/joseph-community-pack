@@ -43,6 +43,7 @@
 - id: mark_shapo
   config:
     persistent: true
+    keepOnSwitchOut: true
   behaviors:
     - useId: next-hit-critical
       definitionId:

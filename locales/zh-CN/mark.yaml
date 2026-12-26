@@ -9,7 +9,7 @@ mark_xueyi:
   description: 每层<shield>抵挡1点伤害</shield> 解除时持有者<damage>体力降至1点</damage>
 mark_shapo:
   name: 沙魄
-  description: 下一招<guaranteedHit>必中</guaranteedHit> 若为攻击技则<buff>必定暴击</buff>
+  description: 下一招<guaranteedHit>必中</guaranteedHit> 若为攻击技则<buff>必定暴击</buff>。换场保留
 mark_yinyueyinji:
   name: 银月印记
   description: 下一个上场的队友在上场回合<buff>获得70%闪避</buff>
