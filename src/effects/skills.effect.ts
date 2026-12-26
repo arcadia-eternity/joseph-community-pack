@@ -16,6 +16,10 @@ import {
   numberParam,
 } from '@arcadia-eternity/content-sdk'
 
+const combatStats = ['atk', 'def', 'spa', 'spd', 'spe'] as const
+const boosts = combatStats.map(stat => 'stat_stage_' + stat + '_up')
+const drops = combatStats.map(stat => 'stat_stage_' + stat + '_down')
+
 function localMark(content: EffectModuleContext, id: string): BaseMark {
   const prototype = content.marks.get(content.id(id) as baseMarkId)
   if (!prototype) throw new Error('Missing mark: ' + id)
@@ -161,6 +165,7 @@ export class BonusAgainstWeakened {
       id: content.id('bonus-against-weakened'),
       sourceKind: 'skill',
       triggers: [T.OnBeforeCalculateDamage],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: drops }],
       when: ctx =>
         Boolean(
           conditions.selfUsesSkill(ctx) && ctx.parent.origin.trigger !== 'effect' && stages(ctx.parent.target, 'down'),
@@ -177,6 +182,7 @@ export class CritPerPositiveStage {
       id: content.id('crit-per-positive-stage'),
       sourceKind: 'skill',
       triggers: [T.AfterUseSkillCheck],
+      markRelations: [{ operation: 'check', target: 'skillTarget', markId: boosts }],
       operations: ['addCritRate'],
       apply(ctx) {
         if (conditions.selfUsesSkill(ctx))
@@ -286,6 +292,7 @@ export class RandomStatus {
       triggers: [T.OnHit],
       operations: [{ operation: 'addMark', target: 'skillTarget' }],
       markRelations: [
+        { operation: 'check', target: 'skillTarget', mark: { tag: 'status' } },
         { operation: 'check', target: 'self', markId: content.id('mark_emblem_wangzhe') },
         { operation: 'add', target: 'skillTarget', mark: { tag: 'status' } },
       ],

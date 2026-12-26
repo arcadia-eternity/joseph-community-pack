@@ -1,21 +1,21 @@
 mark_ability_wangzhe:
   name: 王者
-  description: 在场时怒气不低于30 免疫对手施加的状态
+  description: 在场时<rage>怒气不低于30</rage> 免疫对手施加的状态
 mark_emblem_wangzhe:
   name: 王者
-  description: 逆世星阵优先施加目标尚未持有的不良状态
+  description: 逆世星阵优先施加目标尚未持有的<status>不良状态</status>
 mark_xueyi:
   name: 血衣
-  description: 每层抵挡1点伤害 解除时持有者体力降至1点
+  description: 每层<shield>抵挡1点伤害</shield> 解除时持有者<damage>体力降至1点</damage>
 mark_shapo:
   name: 沙魄
-  description: 下一招必中 若为攻击技则必定暴击
+  description: 下一招<guaranteedHit>必中</guaranteedHit> 若为攻击技则<buff>必定暴击</buff>
 mark_yinyueyinji:
   name: 银月印记
-  description: 下一个上场的队友在上场回合获得70%闪避
+  description: 下一个上场的队友在上场回合<buff>获得70%闪避</buff>
 mark_kongbu:
   name: 空步
-  description: 下回合吸收攻击伤害 每次吸收有35%概率反弹
+  description: 下回合<shield>吸收攻击伤害</shield> 每次吸收有35%概率反弹
 mark_dixian:
   name: 地陷
-  description: 下回合攻击技能无效
+  description: 下回合<debuff>攻击技能无效</debuff>
